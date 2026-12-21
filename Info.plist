@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>Workie Talkie</string>
+    <key>CFBundleDisplayName</key>
+    <string>Workie Talkie</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.qburst.workietalkie</string>
+    <key>CFBundleExecutable</key>
+    <string>WorkieTalkie</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+
+    <!-- Menu-bar-only app: no Dock icon, no main window. -->
+    <key>LSUIElement</key>
+    <true/>
+
+    <!-- Microphone access (push-to-talk capture). -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Workie Talkie uses your microphone so teammates can hear you when you push to talk.</string>
+
+    <!-- Local network discovery + audio between teammates on the same Wi-Fi. -->
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>Workie Talkie finds teammates and sends voice over your local network.</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_workietalkie._udp</string>
+    </array>
+
+    <!-- Calendar access to auto-enable approval mode during meetings. -->
+    <key>NSCalendarsUsageDescription</key>
+    <string>Workie Talkie checks your calendar so it can require approval for incoming talk while you're in a meeting.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>Workie Talkie checks your calendar so it can require approval for incoming talk while you're in a meeting.</string>
+</dict>
+</plist>

@@ -1,0 +1,7 @@
+.last-build-version
+
+# build output
+.build/
+*.app
+.DS_Store
+.claude/settings.local.json

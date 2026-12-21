@@ -1,0 +1,15 @@
+Custom walkie-talkie sounds
+===========================
+
+Drop your audio files in this folder, then run ./build.sh
+
+File names (exact):
+  chirp.wav   → plays when a transmission STARTS  (the "tu-du-du-du-du")
+  roger.wav   → plays when a transmission ENDS    (optional close beep)
+
+Accepted formats: .wav  .mp3  .m4a  .caf  .aiff
+
+Notes:
+  • Keep them short (ideally under ~1.5 seconds).
+  • If a file is missing, the app falls back to its built-in synthesized tone.
+  • Only "chirp" and "roger" are recognized; other names are ignored.
